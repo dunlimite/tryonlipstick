@@ -1,0 +1,6 @@
+{
+  "name": "Tyron Lipstick",
+  "description": "Try different lipstick shades on your photo with Tyron Lipstick. Explore virtual lipstick colors, preview your look, and discover your favorite shades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
